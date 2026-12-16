@@ -1,0 +1,3 @@
+interface:
+  display_name: "Print It"
+  short_description: "Send a Bambu print with the chosen AMS spool and verify startup"
